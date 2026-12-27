@@ -22,7 +22,7 @@ gross_margin_pct FLOAT(11,9),
 gross_income DECIMAL(12,4) NOT NULL,
 rating FLOAT(2,1));
 SELECT*FROM project_walmart_table;
-SELECT COUNT(*) AS toatl_rows FROM project_walmart_table;
+SELECT COUNT(*) AS total_rows FROM project_walmart_table;
 SELECT*,
 (CASE 
 WHEN time BETWEEN '00:00:00' AND '12:00:00' THEN 'Morning'
